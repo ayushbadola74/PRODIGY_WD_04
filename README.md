@@ -7,23 +7,22 @@ It showcases my skills, projects, certifications, education, and contact info in
 
 🚀 Features
 
--Dark themed responsive UI
--Resume download option
--Skills badges & project cards
--Contact links (Email, GitHub, LinkedIn)
+- Dark themed responsive UI
+- Resume download option
+- Skills badges & project cards
 
 ---
 
 🛠️ Tech Stack
 
--HTML5
--CSS3
--JavaScript (ES6)
+- HTML5
+- CSS3
+- javaScript (ES6)
 
 ---
 
 🔗 Live Demo
-
+[Live](https://ayushbadola74.github.io/PRODIGY_WD_04/)
 ---
 
 ## 👨‍💻 Author  
